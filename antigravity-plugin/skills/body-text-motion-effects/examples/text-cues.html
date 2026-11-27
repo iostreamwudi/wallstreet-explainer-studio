@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正文动效 · 提示词到画面的三个动作</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#261f18;background:#f4f1e8;font:clamp(18px,2.1vw,31px)/1.55 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:7vw 6vw}h1{font-size:1.9em;margin:0 0 1em;line-height:1.28}p{margin:.3em 0 1.4em}
+#list{margin:0;padding:0;list-style:none}#list li{padding:.4em 0;border-top:1px solid #b6afa4}#compare{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+#compare article{padding:.8em;border-top:3px solid #a3412d;background:#ebe6db}
+#timeline{border-left:2px solid #a3412d;padding-left:1em}#timeline p{margin:0 0 1em}
+button,select{font:inherit}button,select{cursor:pointer;background:#fff;border:1px solid #958d82;color:#241d16;padding:.25em .55em}
+nav{margin-bottom:2em;display:flex;gap:.5em}.cue{opacity:0;transform:translateY(9px)}.on{opacity:1;transform:none}
+</style>
+<main><nav><label>画面 <select id="mode"><option value="list">逐项揭示</option><option value="compare">并列对照</option><option value="timeline">事件顺序</option></select></label><button id="play">重播</button></nav>
+<h1 id="heading"></h1><section id="stage" aria-live="polite"></section></main>
+<script>
+const scenes={
+  list:{title:'一张图片要通过哪三道检查？',tag:'li',items:['先辨认主体。','查到它的原始出处。','确认可用的授权范围。']},
+  compare:{title:'两种材料各自回答什么？',tag:'article',items:['原始记录：当时发生了什么？','机制示意：为什么会发生？']},
+  timeline:{title:'观众先看到什么？',tag:'p',items:['00:00　展示未裁切的原件。','00:02　放大口播提到的字句。','00:04　回到全景，保留出处。']}
+};
+const times={list:[0,1.1,2.2],compare:[0,1.4],timeline:[0,2,4]};
+let frame=0;
+function selectScene(key){
+  const name=Object.hasOwn(scenes,key)?key:'list';document.querySelector('#mode').value=name;
+  const scene=scenes[name];document.querySelector('#heading').textContent=scene.title;
+  const block=document.createElement(name==='list'?'ul':'div');block.id=name;
+  for(const text of scene.items){const cue=document.createElement(scene.tag);cue.className='cue';cue.textContent=text;block.append(cue);}
+  document.querySelector('#stage').replaceChildren(block);return name;
+}
+function seek(seconds){
+  const key=document.querySelector('#mode').value;
+  [...document.querySelectorAll('.cue')].forEach((el,i)=>{
+    const t=Math.max(0,Math.min(1,(seconds-times[key][i])/.22)), ease=1-(1-t)**3;
+    el.style.opacity=ease;el.style.transform='translateY('+((1-ease)*9)+'px)';
+  });
+}
+function preview(){
+  cancelAnimationFrame(frame);const start=performance.now(),key=selectScene(document.querySelector('#mode').value);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){seek(99);return;}
+  function tick(now){const sec=(now-start)/1000;seek(sec);if(sec<times[key].at(-1)+.23)frame=requestAnimationFrame(tick);}
+  frame=requestAnimationFrame(tick);
+}
+window.seekTextCue=(key,seconds)=>{cancelAnimationFrame(frame);selectScene(key);seek(seconds);};
+document.querySelector('#play').onclick=preview;document.querySelector('#mode').onchange=preview;preview();
+</script></html>

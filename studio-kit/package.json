@@ -1,0 +1,22 @@
+{
+  "name": "explainer-studio-components",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable Remotion components for documentary explainers",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "studio": "remotion studio index.tsx",
+    "bundle": "remotion bundle index.tsx --out-dir=dist"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.515",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.515"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

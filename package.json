@@ -1,0 +1,14 @@
+{
+  "name": "wallstreet-explainer-studio",
+  "version": "1.0.0",
+  "description": "Production skills and rendering tools for Chinese science, technology and finance explainers.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  },
+  "license": "MIT"
+}

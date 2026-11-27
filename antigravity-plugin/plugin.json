@@ -1,0 +1,11 @@
+{
+  "name": "wallstreet-explainer-studio",
+  "displayName": "Wallstreet Explainer Studio · 零一",
+  "version": "2.3.0",
+  "description": "中文财经、科技与科普讲解视频工作室。从选题和原件出发，协调六个制作岗位，交付可审的镜头、时间线和成片。",
+  "suggestedPrompts": [
+    "帮我做一条《XXX》深度科普/财经视频，先按流程跟我对齐风格和架构",
+    "把我的口播视频和逐句台词做成精装讲解片，先在浏览器里实时预览",
+    "用 explainer_studio_director 拆解一个选题并输出带引擎路由的完整导演表"
+  ]
+}
