@@ -23,9 +23,9 @@
 |---|---|---|
 | **60+ 爆款侦查 & 高质量大池取材** | `topic-research-and-assets` | ① `research_creators.py`（`--limit 15 --subs 5`）横扫五大平台 60～75+ 爆款、热评、YouTube 钩子与封面拼图；② `harvest_assets.py` + 全网溯源采集 20～35 段视频、35～60+ 高分照片、6+ 篇一手长文及口播直指的原帖/财报/公告截图 |
 | **总编导、叙事取证、呼吸感混音与终审** | `wallstreet-explainer-studio` | 唯一总入口；统领三道卡点、导演表、双终审门禁、弹性算力渲染与宣发交付包 |
-| **极简数据卡、Mac 终端、折线/价格对比、审片台** | `fred-remotion-output` | 从 91 套组件检索参考/二创（默认 `brand={false}` 去原品牌角标与私人插段），无描边软阴影 + `Spotlight` |
+| **极简数据卡、Mac 终端、折线/价格对比、审片台** | `fred-remotion-output` | 从已配置的上游目录检索可用的公开组件（默认 `brand={false}` 去原品牌角标与私人插段），无描边软阴影 + `Spotlight` |
 | **步骤卡、对比卡、时间线、清单、Bento 布局** | `body-text-motion-effects` | 需要结构化正文模块动效时参考，拒绝普通淡入 PPT |
-| **历史手稿、论文、古籍/财报特写 + 2.5D 立绘** | `textbook-imagery-video` | 需要 Three.js r170 `BokehPass` 真实光学浅景深书页 + 着色器荧光笔 + 2.5D 立牌时调用 |
+| **历史手稿、论文、古籍/财报特写 + 2.5D 立绘** | `textbook-imagery-video` | 提取 PDF 书页、来源与焦点框，接公开翻页组件；复杂景深和立牌按镜头定制 |
 | **自由构图原创 SVG/Canvas/GSAP 精确曲线动效** | `hyperframes` | 需要超精密逐帧 HTML/GSAP 原创镜时调用（仅用纯本地开源能力） |
 | **Remotion 组件编写、转场、排版防溢出** | `remotion-best-practices` | 编写任何 Remotion 代码时遵循官方规范 |
 | **两阶段配音（初稿免费 → 定稿百炼）** | `voicestudio` | 初稿探测 `localhost:3900` / 回退免费 `edge-tts`；定稿切百炼 `cosyvoice-v3-plus` 短句缓存合成 |
@@ -47,5 +47,5 @@
 
 - **永久资产库**：`_studio_assets/`（`channel_intro/`、`bgm_library/`、`sfx_library/`、`props_library/`）
 - **共享 Node/Python 运行时与弹性渲染脚本**：`_studio_runtime/` 可接入自备的云端渲染和扩展工具。仓库的[原创共享组件](../studio-kit/README.md)可独立安装，内含 Remotion 4.0.515、翻页片头、原件聚焦、逐词字幕、转场与摄影机轨迹。
-- **FredTalk（自备上游组件）**：如已按其授权安装原组件包，可用其 `scripts/catalog.py` 检索。在随附库中可使用 `kit/scenes.js`、`kit/scenes_plus.js` 和小林原生版式。
+- **FredTalk（自备上游组件）**：按[公开目录检索桥](../antigravity-plugin/skills/fred-remotion-output/SKILL.md)安装或指定官方目录后即可检索。在随附库中可使用 `kit/scenes.js`、`kit/scenes_plus.js` 和小林原生版式。
 - **按字体许可使用的字体目录**：`fonts/`

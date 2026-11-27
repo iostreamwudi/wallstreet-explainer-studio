@@ -24,4 +24,14 @@
 
 `_studio_assets/` 和 `_studio_runtime/` 表示制作者工作区内自备的品牌、声音或算力资源。外部素材商用授权、子服务账号、音色克隆授权、云端计费和 GPU 访问由使用方配置。制作前按当前环境核对可用入口。
 
-FredTalk 的原组件库、素材和商标需通过原作者授权渠道取得。可用本仓库的 Studio 版式、原生小林场景或手写图形实现同类镜头。脚本默认不附 API 密钥、浏览器用户数据和厂商服务端点凭据。
+## 创作扩展
+
+| 扩展 | 随发行包提供的部分 | 上游与授权 |
+| --- | --- | --- |
+| HyperFrames | Studio 的原生 CLI 渲染桥、3 秒示例，以及六份原版技术参考。命令行和浏览器按需安装。 | [上游版本](https://github.com/heygen-com/hyperframes/tree/1cb750bbae3ab2aaecc19f300d8cc2a55adab08b) · [随附 Apache-2.0](antigravity-plugin/skills/hyperframes/upstream/LICENSE) |
+| rea-video | Studio 的本地拆片入口，外加锁定版本的完整上游技能文字。原版 CLI 和 OCR 按需安装。 | [上游版本](https://github.com/JuneYaooo/rea-video/tree/78160e053d378018e970d802d7bb7fa976c649f3) · [随附 Apache-2.0](antigravity-plugin/skills/rea-video/upstream/LICENSE) · [NOTICE](antigravity-plugin/skills/rea-video/upstream/NOTICE) |
+| FredTalk | Studio 的公开目录检索桥；可对接已安装的官方源码，下载时按需选择示例与媒体。 | [FredTalk 代码与 MIT 许可](https://github.com/njrhts2kvv-star/FredTalk/blob/61064de4c3b9ae6fd8e01264d8e7231aafecb2b2/LICENSE) · [源素材使用说明](https://github.com/njrhts2kvv-star/FredTalk/blob/61064de4c3b9ae6fd8e01264d8e7231aafecb2b2/library/material-policy.json) |
+| Remotion 技能 | Studio 自写的帧时钟、打包和验片说明，链接至官方手册。运行时由各工程的 npm 锁文件安装。 | [官方技能库](https://github.com/remotion-dev/skills/tree/a3f4098a2afd0e13f6a6f8c8760e275f75457ea9) · [Remotion 运行许可](https://www.remotion.dev/docs/license) |
+| 书页与音频粗剪 | Studio 自写的本地 PDF 栅格化、原件焦点记录、原声保留区间拼接、字幕重定时和响度检查。安装 Poppler 或 FFmpeg 以启用相应功能。 | [书页适配](antigravity-plugin/skills/textbook-imagery-video/SKILL.md) · [音频粗剪适配](antigravity-plugin/skills/audio-subtitle-roughcut/SKILL.md) |
+
+另外获得的媒体、商标、字体及录音依各自授权使用。

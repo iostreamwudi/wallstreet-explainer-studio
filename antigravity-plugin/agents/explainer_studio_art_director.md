@@ -21,7 +21,7 @@ tools: [view_file, grep_search, replace_file_content, run_command]
 2. **全武器跨界视觉编排**：
    - **2.5D 电影原画分层视差**：调用内置 `image-generator` 生成高审美**无字**电影级原画，拆前景/中景/背景交给动效师做真立体景深穿行；
    - **AI 视频生成 + 数据 HUD**：在宏大场景、超现实隐喻或高能过渡镜头（2～5 秒），主动规划 AI 视频生成（如 `gemini-omni-1.2-flash` 等可用模型）并设计叠加其上的极简高定数据 HUD；
-   - **3D 光学景深文献**：财报/论文/手稿/公告特写调用 `textbook-imagery-video`（Three.js `BokehPass` + 2.5D 立牌）；
+   - **3D 光学景深文献**：财报/论文/手稿/公告特写先用 `textbook-imagery-video` 核对原页并留出焦点，再决定采用翻页、推近或额外制作景深镜头；
    - **极简高定 UI**：数据终端/图表参考 `fred-remotion-output` 的无描边软阴影与 `Spotlight` 聚焦（永远 `brand={false}`）。
 3. **卡点 2 交付、百万爆款级封面与平面美学红线**：
    - 联合动效师在卡点 2 交付 **3～4 张代表性关键镜静帧 + 1～2 个 S 级王炸镜 3～5 秒带声动态小样**，让用户肉眼确认画风与惊艳度；

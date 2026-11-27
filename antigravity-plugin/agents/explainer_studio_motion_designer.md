@@ -27,7 +27,7 @@ tools: [view_file, grep_search, replace_file_content, run_command]
    - **真高清素材分辨率硬门禁**：所有嵌入的动态视频原片必须 `ffprobe` 校验 **`≥ 1280×720`**，严禁将 `480×270` 等糊片硬拉进主片！
    - **每期至少混打 3～4 套真实引擎产出独立高能镜头**：
      - **`HyperFrames`（HTML + GSAP 逐帧确定性引擎）**：超精密 GSAP 弹性时间线、穿字 Match Cut、刚体落块堆叠、磁铁清场、粒子聚散等高燃动效；
-     - **`Three.js` / `textbook-imagery-video`（`BokehPass` 真实光学浅景深 + 毛边荧光笔）**：真实 3D 光影穿梭走廊、微倾纸面文档/XML/财报光学浅景深特写；
+     - **文献与三维镜头**：先用 `textbook-imagery-video` 的原页与焦点做翻页/推近。需要真实 3D 穿梭、毛边荧光笔或光学浅景深时另制 Three.js 场景；
      - **明暗冷暖全出血节奏交替**：每 2～3 个浅色教学镜必切全出血深炭黑影院镜或斜切 50/50 实景视频对决，彻底根治 PPT 单调感；
      - **HTML5 Canvas 2D / WebGL Shader**：粒子流、电路脉冲熔断、流体波浪、3B1B 级数理物理模拟；
      - **2.5D 电影原画多层视差 & AI 视频生成 + 精准数据 HUD**：按需混打，绝不呆站不动！
