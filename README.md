@@ -10,11 +10,11 @@
 
 ## 项目一键生成的完整成片
 
-**《黄仁勋重返英伟达 CEO》** 是使用本项目一键生成的完整竖屏讲解视频，交付分辨率为 2160 × 3840，30 fps，BT.709。点击封面即可播放或下载 4K MP4。
+**《黄仁勋重返英伟达 CEO》** 是使用本项目一键生成的完整竖屏讲解视频，交付分辨率为 2160 × 3840，30 fps，BT.709。点击封面可下载完整 4K MP4。
 
 [![《黄仁勋重返英伟达 CEO》4K 竖屏成片封面，点击播放完整视频](docs/media/huang-return-nvidia-poster.jpg)](https://github.com/iostreamwudi/wallstreet-explainer-studio/releases/download/showcase-huang-return-nvidia-2026-11-28/huang-return-nvidia-4k-vertical.mp4)
 
-这段作品展示了工作室从财经选题到完整竖屏成片的一键制作流程。视频长约 6 分 8 秒，为避免将 909 MB 视频放进 Git 源码历史，原始 MP4 作为 GitHub Release 发行附件提供。[观看或下载完整 4K 成片](https://github.com/iostreamwudi/wallstreet-explainer-studio/releases/download/showcase-huang-return-nvidia-2026-11-28/huang-return-nvidia-4k-vertical.mp4)。
+这段作品展示了工作室从财经选题到完整竖屏成片的一键制作流程。视频长约 6 分 8 秒，原始 MP4 作为 GitHub Release 发行附件提供。[下载完整 4K 成片](https://github.com/iostreamwudi/wallstreet-explainer-studio/releases/download/showcase-huang-return-nvidia-2026-11-28/huang-return-nvidia-4k-vertical.mp4)。
 
 ## 看样片
 
